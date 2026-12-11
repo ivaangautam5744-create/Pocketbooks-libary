@@ -1,0 +1,12 @@
+{
+  "books": [
+    {
+      "id": "sample",
+      "title": "Test Book (delete me)",
+      "author": "Pocket Books",
+      "lang": "hi",
+      "cat": "",
+      "file": "books/sample.txt"
+    }
+  ]
+}
